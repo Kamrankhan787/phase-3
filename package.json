@@ -1,0 +1,30 @@
+{
+  "name": "evolution-of-todo",
+  "version": "1.0.0",
+  "description": "AI-Powered Todo Chatbot - Phase III",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx -y concurrently \"npm:dev:frontend\" \"npm:dev:backend\"",
+    "dev:frontend": "next dev",
+    "dev:backend": "uv run uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "better-auth": "latest",
+    "lucide-react": "^0.323.0",
+    "next": "14.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.16",
+    "@types/react": "^18.2.52",
+    "@types/react-dom": "^18.2.18",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.3.3"
+  }
+}

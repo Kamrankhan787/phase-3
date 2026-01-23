@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlmodel
+pydantic-settings
+python-dotenv
+python-jose[cryptography]
+bcrypt
+email-validator
+python-multipart
+openai
+mcp
+asyncpg
+psycopg2-binary
