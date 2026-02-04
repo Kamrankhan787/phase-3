@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { Send, Loader2, CheckCircle2, Trash2, Edit3, List } from 'lucide-react';
-import { API_URL } from '@/lib/api';
+import { API_URL } from '../../lib/api';
 
 interface Message {
     role: 'user' | 'assistant';

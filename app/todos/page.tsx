@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
-import { API_URL } from "@/lib/api";
+import { API_URL } from "../../lib/api";
 import { Navbar } from "@/components/Navbar";
 import { Plus, Trash2, CheckCircle, Circle, Calendar, Layout, Loader2, ArrowRight } from "lucide-react";
 

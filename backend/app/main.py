@@ -37,4 +37,4 @@ app.include_router(chat.router)  # Phase III: Chat endpoint
 
 @app.get("/")
 def read_root():
-    return {"message": "Welcome to the Evolution of Todo API (Phase II)"}
+    return {"message": "Welcome to the Evolution of Todo API (Phase III)"}

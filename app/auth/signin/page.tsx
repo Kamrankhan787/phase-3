@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/context/AuthContext";
-import { API_URL } from "@/lib/api";
+import { API_URL } from "../../../lib/api";
 import { LogIn, Mail, Lock, ArrowRight, AlertCircle } from "lucide-react";
 
 export default function SignIn() {
